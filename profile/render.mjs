@@ -76,8 +76,8 @@ for(const dark of [true,false]){
  start(630,366,'GitHub activity',sample||'04 / STATS');
  const metrics=['Commits','PRs','Issues','Stars','Repos'];
  counts.forEach((v,i)=>{
-  const n=Math.round(11*Math.log1p(v)/Math.log1p(max)),x=75+120*i;
-  for(let j=0;j<11;j++)for(let k=0;k<4;k++)content+=anim(rect(x-38+k*20,268-j*18,16,14,j<n?s[Math.min(4,2+Math.floor(j/4))]:s[0],3),i*130+j*71,'drop');
+  const n=Math.round(9*Math.log1p(v)/Math.log1p(max)),x=75+120*i;
+  for(let j=0;j<9;j++)for(let k=0;k<4;k++)content+=anim(rect(x-38+k*20,268-j*18,16,14,j<n?s[Math.min(4,2+Math.floor(j/4))]:s[0],3),i*130+j*71,'drop');
   content+=anim(txt(x,257-18*n,v,25,ink,'middle'),i*130+530)+txt(x,316,metrics[i],21,ink,'middle');
  });
  content+=txt(315,348,'First three metrics cover the past year',16,muted,'middle');
@@ -112,7 +112,7 @@ for(const dark of [true,false]){
  content+=txt(34,276,best?'Longest streak   '+days[first].date+'  →  '+days[end].date:'No active days',22);
  ['Contributions','Current streak','Longest streak'].forEach((label,i)=>{content+=anim(txt(940,107+i*73,label,22,muted)+txt(1240,108+i*73,[contributions,now,best][i],27,red,'end'),270*i)});
  if(data)content+=txt(940,302,data.followers+' followers',20,muted);
- await save('streak',sample+' '+contributions+' contributions, current streak '+now+' days, longest '+best+' days');
+ await save('streak',sample+' '+contributions+' contributions, current streak '+now+' day'+(now===1?'':'s')+', longest '+best+' day'+(best===1?'':'s'));
  start(1280,81,'Selected projects','07 / BUILDS');await save('work','Selected projects',cfg.portfolio+'#projects');
  for(const [i,[name,desc,tag,other,url]] of cfg.projects.entries()){
   start(630,242,name,url.includes('github.com/')?'Repo ↗':'Portfolio ↗');
