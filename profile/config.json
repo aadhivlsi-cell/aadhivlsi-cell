@@ -1,0 +1,152 @@
+{
+  "user": "aadhivlsi-cell",
+  "name": "Kaviyarasu S",
+  "role": "Electronics Engineer",
+  "focus": "IoT & Embedded Systems Developer",
+  "location": "Salem, Tamil Nadu, India",
+  "avatar": "avatar.webp",
+  "crop": [
+    316,
+    192,
+    378,
+    378
+  ],
+  "portfolio": "https://aadhivlsi-cell.github.io/",
+  "bio": [
+    [
+      "Now",
+      "Building FURY V6, an AI humanoid robot"
+    ],
+    [
+      "2026",
+      "Exploring AI and IoT in robotics with EduSkills"
+    ],
+    [
+      "Jun 2026",
+      "IoT and embedded systems at PCS Software Solutions"
+    ],
+    [
+      "2024–28",
+      "B.E. Electronics Engineering (VLSI) Design and Technology"
+    ]
+  ],
+  "school": "Muthayammal Engineering College, Rasipuram",
+  "stack": [
+    [
+      "Verilog",
+      "logic"
+    ],
+    [
+      "VHDL",
+      "chip"
+    ],
+    [
+      "Python",
+      "Python"
+    ],
+    [
+      "Vivado",
+      "wave"
+    ],
+    [
+      "Basys 3",
+      "chip"
+    ],
+    [
+      "Zynq Z7",
+      "chip"
+    ],
+    [
+      "eSim",
+      "wave"
+    ],
+    [
+      "PCB design",
+      "circuit"
+    ],
+    [
+      "Arduino",
+      "Arduino"
+    ],
+    [
+      "ESP32",
+      "Espressif"
+    ],
+    [
+      "ESP8266",
+      "Espressif"
+    ],
+    [
+      "Raspberry Pi",
+      "RaspberryPi"
+    ],
+    [
+      "Blynk",
+      "wifi"
+    ],
+    [
+      "Sensors",
+      "wave"
+    ],
+    [
+      "PLC",
+      "logic"
+    ],
+    [
+      "Robotics",
+      "robot"
+    ]
+  ],
+  "projects": [
+    [
+      "FURY V6",
+      "An AI humanoid robot that turns decisions into coordinated motion.",
+      "Robotics",
+      "Embedded AI",
+      "https://aadhivlsi-cell.github.io/#projects"
+    ],
+    [
+      "Battery protection",
+      "Monitoring battery conditions to help protect the cells in a pack.",
+      "BMS",
+      "Electronics",
+      "https://aadhivlsi-cell.github.io/#projects"
+    ],
+    [
+      "Rain detection",
+      "A rain sensor triggers a mechanism to shelter clothes drying outside.",
+      "IoT",
+      "Automation",
+      "https://aadhivlsi-cell.github.io/#projects"
+    ],
+    [
+      "Interactive portfolio",
+      "A one-minute tour of my work with scrolling glass panels and project cards.",
+      "JavaScript",
+      "CSS",
+      "https://github.com/aadhivlsi-cell/aadhivlsi-cell.github.io"
+    ]
+  ],
+  "links": [
+    [
+      "Instagram",
+      "https://www.instagram.com/itz_maddy__boi/",
+      "Instagram"
+    ],
+    [
+      "GitHub",
+      "https://github.com/aadhivlsi-cell",
+      "Github"
+    ],
+    [
+      "LinkedIn",
+      "https://www.linkedin.com/in/kaviyarasu-s-91ab6b338/",
+      "Linkedin"
+    ],
+    [
+      "Email",
+      "mailto:kaviyarasuvlsi@gmail.com",
+      "Gmail"
+    ]
+  ]
+}
