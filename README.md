@@ -6,9 +6,9 @@
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img width="100%" src="profile/cards/stack-light.svg" alt="Verilog, VHDL, Python, Vivado, Basys 3, Zynq Z7, eSim, PCB design, Arduino, ESP32, ESP8266, Raspberry Pi, Blynk, Sensors, PLC, Robotics"></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="49%" src="profile/cards/stats-light.svg" alt=" Commits 7, PRs 0, Issues 0, Stars 0, Repos 2"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img width="49%" src="profile/cards/languages-light.svg" alt=" Language mix by bytes CSS 45%, JavaScript 30%, HTML 25%"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="49%" src="profile/cards/stats-light.svg" alt=" Commits 8, PRs 0, Issues 0, Stars 0, Repos 2"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img width="49%" src="profile/cards/languages-light.svg" alt=" Language mix by bytes CSS 45%, JavaScript 30%, HTML 25%"></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" src="profile/cards/streak-light.svg" alt=" 10 contributions, current streak 1 days, longest 1 days"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" src="profile/cards/streak-light.svg" alt=" 11 contributions, current streak 1 day, longest 1 day"></picture></p>
 
 <p align="center"><a href="https://aadhivlsi-cell.github.io/#projects"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/work-dark.svg"><img width="100%" src="profile/cards/work-light.svg" alt="Selected projects"></picture></a></p>
 
