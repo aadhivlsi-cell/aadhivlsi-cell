@@ -16,6 +16,17 @@
 
 <p align="center"><a href="https://aadhivlsi-cell.github.io/#projects"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><img width="49%" src="profile/cards/project-2-light.svg" alt="Rain detection — A rain sensor triggers a mechanism to shelter clothes drying outside."></picture></a> <a href="https://github.com/aadhivlsi-cell/aadhivlsi-cell.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><img width="49%" src="profile/cards/project-3-light.svg" alt="Interactive portfolio — A one-minute tour of my work with scrolling glass panels and project cards."></picture></a></p>
 
+## Embedded systems projects
+
+| Source code | Build guide |
+| --- | --- |
+| [Offline Raspberry Pi 4 voice assistant with Vosk](https://github.com/aadhivlsi-cell/AI-Mini-Assistant-Offline) | [Speech recognition](https://aadhivlsi-cell.github.io/projects/raspberry-pi-voice-assistant.html) |
+| [ESP32 rain detection and automatic clothesline](https://github.com/aadhivlsi-cell/Smart-Rain-Clothesline) | [Motor control](https://aadhivlsi-cell.github.io/projects/smart-rain-clothesline.html) |
+| [ESP32 predictive maintenance with vibration analysis](https://github.com/aadhivlsi-cell/AI-Predictive-Maintenance) | [Machine monitoring](https://aadhivlsi-cell.github.io/projects/esp32-predictive-maintenance.html) |
+| [PRECOGNITION — ESP32 mine safety and SOS prototype](https://github.com/aadhivlsi-cell/PRECOGNITION-Mine-Safety) | [Hazard monitoring](https://aadhivlsi-cell.github.io/projects/precognition.html) |
+| [AirGuard — ESP32 air quality monitoring with MQTT](https://github.com/aadhivlsi-cell/AirGuard-Smart-Air-Quality) | [Environmental sensing](https://aadhivlsi-cell.github.io/projects/airguard.html) |
+| [ESP32-CAM live video streaming with OV2640](https://github.com/aadhivlsi-cell/ESP32-CAM-Live-Streaming) | [Embedded video](https://aadhivlsi-cell.github.io/projects/esp32-cam.html) |
+
 <p align="center"><a href="https://www.instagram.com/itz_maddy__boi/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-0-dark.svg"><img width="23%" src="profile/cards/link-0-light.svg" alt="Instagram"></picture></a> <a href="https://github.com/aadhivlsi-cell"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg"><img width="23%" src="profile/cards/link-1-light.svg" alt="GitHub"></picture></a> <a href="https://www.linkedin.com/in/kaviyarasu-s-91ab6b338/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg"><img width="23%" src="profile/cards/link-2-light.svg" alt="LinkedIn"></picture></a> <a href="mailto:kaviyarasuvlsi@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg"><img width="23%" src="profile/cards/link-3-light.svg" alt="Email"></picture></a></p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><img width="100%" src="profile/cards/footer-light.svg" alt="git push origin main — Everything up-to-date"></picture></p>
